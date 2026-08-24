@@ -1,0 +1,16 @@
+.DS_Store
+
+# Build output
+build/
+Debug/
+Release/
+x64/
+*.o
+Contact/Contact
+
+# IDE user data
+.vs/
+.vscode/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
