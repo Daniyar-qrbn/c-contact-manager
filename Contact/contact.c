@@ -161,11 +161,11 @@ void ModifyContact(Contact* pc)
 
 int cmp_peo_by_name(const void* e1,const void* e2)
 {
-    return strcmp(((PeoInfo*)e1)->name,((PeoInfo*)e2)->name);
+    return strcmp(((const PeoInfo*)e1)->name,((const PeoInfo*)e2)->name);
 }
 void SortContact(Contact* pc)
 {
     assert(pc);
-    qsort(pc->data,pc->count,sizeof(PeoInfo),cmp_peo_by_name);
+    qsort(pc->data,(size_t)pc->count,sizeof(PeoInfo),cmp_peo_by_name);
     printf("排序成功");
 }
